@@ -7,7 +7,7 @@
 
 # Overview
 
-![ex_screenshot](./img/overview.gif)
+![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/wiki/Good-Choice-%EC%82%AC%EC%9A%A9%EB%B2%95/_edit/img/overview.gif)
 
 
 # Introduction
