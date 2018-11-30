@@ -30,7 +30,6 @@
   * 시작을 누른다.
   * 정지를 누른다.
 
-![food_wiki](https://user-images.githubusercontent.com/43737828/49315220-2acb4500-f530-11e8-8411-f3603ac63870.gif)
 ![food_wiki](https://user-images.githubusercontent.com/43737828/49316342-fe192c80-f533-11e8-8640-7e353a8a2ba7.gif)
 
 
@@ -51,7 +50,7 @@
  * 정지를 누른다.
 
 
-![play_wiki](https://user-images.githubusercontent.com/43737828/49315228-3454ad00-f530-11e8-8aac-33d1205b7562.gif)
+![play_wiki](https://user-images.githubusercontent.com/43737828/49316390-328ce880-f534-11e8-8ec8-d7342bd9742d.gif)
 
 
 
@@ -61,12 +60,13 @@
 
  * 원하는 개수만큼 +버튼과 -버튼을 눌러 텍스트 창을 활성화 시킨다.
 
-![self_wiki](https://user-images.githubusercontent.com/43737828/49315231-3c145180-f530-11e8-9453-9d00644e2908.gif)
+![self_wiki](https://user-images.githubusercontent.com/43737828/49316398-36206f80-f534-11e8-9a02-465eb428ad9b.gif)
+
 
  * 고르고 싶은 것들을 적는다.
  * 시작버튼을 누른다.
  * 정지버튼을 누른다.
 
-![self2_wiki](https://user-images.githubusercontent.com/43737828/49315233-42a2c900-f530-11e8-8cd2-4ba762105ae5.gif)
+![self2_wiki](https://user-images.githubusercontent.com/43737828/49316402-391b6000-f534-11e8-9ac2-d27535bf33c7.gif)
 
 
