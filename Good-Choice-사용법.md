@@ -12,8 +12,9 @@
 >   UI를 위해서 배달의 민족 주아체,한나체 PRO, 도현체 총 3가지 글꼴을 반드시 설치해야합니다.
 
 # 사용방법
-1. 프로그램을 실행시킨다.
-2. 원하는 항목을 선택한다. (음식, 놀거리, 직접선택)
+
+* 프로그램을 실행시킨다.
+* 원하는 항목을 선택한다. (음식, 놀거리, 직접선택)
 
 
 ![wiki1](https://user-images.githubusercontent.com/43737828/49316713-22293d80-f535-11e8-9602-3f8c3dea8157.PNG)
@@ -36,7 +37,7 @@
 >![food_wiki](https://user-images.githubusercontent.com/43737828/49316342-fe192c80-f533-11e8-8640-7e353a8a2ba7.gif)
 >
 >
->  * 다른 항목으로 가고 싶으면 리턴 버튼을 누른다.
+>  * 그 전 항목으로 가고 싶으면 리턴 버튼을 누른다.
 >
 ><img width="753" alt="return_wiki" src="https://user-images.githubusercontent.com/43737828/49316629-df676580-f534-11e8-8672-e0c73d05d3e3.png">
 
