@@ -12,7 +12,7 @@
 # Design
 >  설계
 
-![ex_screenshot](./img/first_design.jpg)
+![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/overview.gif)
 
 >  최종 디자인
 
