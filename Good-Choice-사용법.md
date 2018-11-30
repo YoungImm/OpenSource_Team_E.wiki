@@ -15,7 +15,7 @@
 1. 프로그램을 실행시킨다.
 2. 원하는 항목을 선택한다. (음식, 놀거리, 직접선택)
 
-![ex_screenshot](./img/meal.PNG)
+
 
 ![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki1.PNG)
 
