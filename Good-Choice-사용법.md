@@ -6,17 +6,21 @@
 > 1. 프로그램을 실행시킨다.
 > 2. 원하는 항목을 선택한다. (음식, 놀거리, 직접선택)
 
+![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki1.PNG)
+
+![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki2.PNG)
+
 
 
 
 # Design
 >  설계
 
-![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/overview.gif)
+
 
 >  최종 디자인
 
-![ex_screenshot](./img/final_design.PNG)
+![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki1.PNG)
 
 # Release Notes
 ### 2018/11/11 #1
