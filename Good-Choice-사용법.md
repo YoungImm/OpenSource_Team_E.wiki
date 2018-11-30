@@ -31,6 +31,7 @@
   * 정지를 누른다.
 
 ![food_wiki](https://user-images.githubusercontent.com/43737828/49315220-2acb4500-f530-11e8-8411-f3603ac63870.gif)
+![food_wiki](https://user-images.githubusercontent.com/43737828/49316342-fe192c80-f533-11e8-8640-7e353a8a2ba7.gif)
 
 
   * 다른 항목으로 가고 싶으면 리턴 버튼을 누른다.
