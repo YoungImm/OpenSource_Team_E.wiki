@@ -66,4 +66,6 @@
  * 시작버튼을 누른다.
  * 정지버튼을 누른다.
 
+![self2_wiki](https://user-images.githubusercontent.com/43737828/49315233-42a2c900-f530-11e8-8cd2-4ba762105ae5.gif)
+
 
