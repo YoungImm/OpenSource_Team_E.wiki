@@ -24,20 +24,20 @@
 
 ### 음식
 
-* 원하는 탭을 선택한다.
-
-![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki2.PNG)
-
-
-  * 시작을 누른다.
-  * 정지를 누른다.
-
-![food_wiki](https://user-images.githubusercontent.com/43737828/49316342-fe192c80-f533-11e8-8640-7e353a8a2ba7.gif)
-
-
-  * 다른 항목으로 가고 싶으면 리턴 버튼을 누른다.
-
-<img width="753" alt="return_wiki" src="https://user-images.githubusercontent.com/43737828/49316629-df676580-f534-11e8-8672-e0c73d05d3e3.png">
+>* 원하는 탭을 선택한다.
+>
+>![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki2.PNG)
+>
+>
+>  * 시작을 누른다.
+>  * 정지를 누른다.
+>
+>![food_wiki](https://user-images.githubusercontent.com/43737828/49316342-fe192c80-f533-11e8-8640-7e353a8a2ba7.gif)
+>
+>
+>  * 다른 항목으로 가고 싶으면 리턴 버튼을 누른다.
+>
+><img width="753" alt="return_wiki" src="https://user-images.githubusercontent.com/43737828/49316629-df676580-f534-11e8-8672-e0c73d05d3e3.png">
 
 
 
