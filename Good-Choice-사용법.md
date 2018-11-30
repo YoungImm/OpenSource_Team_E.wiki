@@ -3,10 +3,12 @@
 
 
 # 사용방법
-> 1. 프로그램을 실행시킨다.
-> 2. 원하는 항목을 선택한다. (음식, 놀거리, 직접선택)
+1. 프로그램을 실행시킨다.
+2. 원하는 항목을 선택한다. (음식, 놀거리, 직접선택)
 
 ![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki1.PNG)
+
+3. 원하는 탭을 선택한다.
 
 ![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki2.PNG)
 
