@@ -1,6 +1,11 @@
 # 목차
+* 소개
 * 준비
 * 사용방법
+
+# 소개
+ Good Choice는 일상생활 속에서 무언가를 쉽게 선택하지 못할 때 도움을 주는 프로그램입니다. 
+식사메뉴를 고를 때, 오늘 무엇을 하고 놀지 결정 못할 때, 맘에 드는 것들 중 하나를 선택 못할 때 이 프로그램을 사용하면 보다 쉽게 그리고 확실하게 당신을 대신해 선택해 드립니다.
 
 # 준비
 > * 배달의 민족 글꼴 설치하기
@@ -12,9 +17,12 @@
 
 ![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki1.PNG)
 
-3. 원하는 탭을 선택한다.
-
-![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki2.PNG)
+> 음식
+> 원하는 탭을 선택한다.
+> ![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki2.PNG)
+> 시작을 누른다.
+> 정지를 누른다.
+> 다른 항목으로 가고 싶으면 리턴 버튼을 누른다.
 
 
 
