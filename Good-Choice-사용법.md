@@ -2,8 +2,6 @@
 * 소개
 * 사용방법
 
-# OpenSource_Team_E
->    조선대학교 오픈소스SW개론 수업에서 수행하는 팀프로젝트입니다.
 
 # Overview
 
@@ -40,20 +38,4 @@ Updates
 
 ![ex_screenshot](./img/home.PNG)
 
-
-### 2018/11/21 #4
-Updates
-> * 팀원 3명이 각각 구현한 food_choice + home_main + play_choice 화면을 버튼을 누르면 각각 화면으로 이동
-
-### 2018/11/26 #5
-Updates
-> * 놀거리선택 화면 난수를 생성해서 랜덤음식이 보이게 설정
-> * 음식, 놀거리 이미지 업데이트
-
-### 2018/11/28 #6
-Updates
-> * 사용자 선택 화면 기능 구현 및 UI 만들기
-> * 전체 기능 점검
-
-![ex_screenshot](./img/user_choice.gif)
 
