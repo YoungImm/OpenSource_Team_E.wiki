@@ -15,7 +15,8 @@
 1. 프로그램을 실행시킨다.
 2. 원하는 항목을 선택한다. (음식, 놀거리, 직접선택)
 
-<img width="377" alt="wiki1" src="https://user-images.githubusercontent.com/43737828/49316599-c5c61e00-f534-11e8-80a3-3ce9e1d8a762.png">
+
+![wiki1](https://user-images.githubusercontent.com/43737828/49316713-22293d80-f535-11e8-9602-3f8c3dea8157.PNG)
 
 
 
