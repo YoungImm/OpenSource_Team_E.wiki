@@ -1,17 +1,13 @@
 # 목차
-* 소개
 * 사용방법
 
 
-# Overview
+# 사용방법
+> 1. 프로그램을 실행시킨다.
+> 2. 원하는 항목을 선택한다. (음식, 놀거리, 직접선택)
 
-![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/wiki/Good-Choice-%EC%82%AC%EC%9A%A9%EB%B2%95/_edit/img/overview.gif)
 
 
-# Introduction
-> * 개발프로그램 : 결정 도우미 프로그램
-> * 개발환경 : Java Swing + Github
-> * 내용 : 일상생활에서 생기는 결정의 어려움을 도와주는 프로그램입니다.
 
 # Design
 >  설계
