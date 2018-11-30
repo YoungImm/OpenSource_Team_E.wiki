@@ -29,9 +29,9 @@
 >![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki2.PNG)
 >
 >
->  * 시작을 누른다.
+>  * 시작버튼을 누른다.
 >
->  * 정지를 누른다.
+>  * 정지버튼을 누른다.
 >
 >![food_wiki](https://user-images.githubusercontent.com/43737828/49316342-fe192c80-f533-11e8-8640-7e353a8a2ba7.gif)
 >
@@ -49,9 +49,9 @@
 
 ### 놀거리
  
-> * 시작을 누른다.
+> * 시작버튼을 누른다.
 >
-> * 정지를 누른다.
+> * 정지버튼을 누른다.
 >
 >
 >![play_wiki](https://user-images.githubusercontent.com/43737828/49316390-328ce880-f534-11e8-8ec8-d7342bd9742d.gif)
