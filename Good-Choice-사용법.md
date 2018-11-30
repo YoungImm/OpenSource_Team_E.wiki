@@ -37,32 +37,13 @@
 <img width="527" alt="return_wiki" src="https://user-images.githubusercontent.com/43737828/49315197-1e46ec80-f530-11e8-8c75-63a2eccf7e9d.png">
 
 
-# Design
->  설계
 
 
-
->  최종 디자인
-
-![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki1.PNG)
-
-# Release Notes
-### 2018/11/11 #1
-Updates
-> * README.md 파일 최초 작성
-> * Overview 사진등록, Introduction 작성
-
-### 2018/11/12 #2
-Updates
-> * 프로젝트에 사용할 기본 Java Project 틀 Push
-
-### 2018/11/17 #3
-Updates
-> * 11.12에 업데이트한 틀에 홈화면 UI추가
-
-![ex_screenshot](./img/home.PNG)
+### 놀거리
+ 
+ * 시작을 누른다.
+ * 정지를 누른다.
 
 
-![3](https://user-images.githubusercontent.com/43737828/49314413-c0190a00-f52d-11e8-9a1f-7cce0c5eba01.png)
-
+![play_wiki](https://user-images.githubusercontent.com/43737828/49315228-3454ad00-f530-11e8-8aac-33d1205b7562.gif)
 
