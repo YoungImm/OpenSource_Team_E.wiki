@@ -18,8 +18,9 @@
 ![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki1.PNG)
 
 ### 음식
->  * 원하는 탭을 선택한다.
 ![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki2.PNG)
+
+>  * 원하는 탭을 선택한다.
 >  * 시작을 누른다.
 >  * 정지를 누른다.
 >  * 다른 항목으로 가고 싶으면 리턴 버튼을 누른다.
