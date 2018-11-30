@@ -48,13 +48,14 @@
 
 ### 놀거리
  
- * 시작을 누른다.
- * 정지를 누른다.
-
-
-![play_wiki](https://user-images.githubusercontent.com/43737828/49316390-328ce880-f534-11e8-8ec8-d7342bd9742d.gif)
-
-
+> * 시작을 누른다.
+>
+> * 정지를 누른다.
+>
+>
+>![play_wiki](https://user-images.githubusercontent.com/43737828/49316390-328ce880-f534-11e8-8ec8-d7342bd9742d.gif)
+>
+>
 
 
 
