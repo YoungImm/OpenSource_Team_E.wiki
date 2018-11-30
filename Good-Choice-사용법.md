@@ -52,3 +52,18 @@
 
 ![play_wiki](https://user-images.githubusercontent.com/43737828/49315228-3454ad00-f530-11e8-8aac-33d1205b7562.gif)
 
+
+
+
+
+### 직접 선택
+
+ * 원하는 개수만큼 +버튼과 -버튼을 눌러 텍스트 창을 활성화 시킨다.
+
+![self_wiki](https://user-images.githubusercontent.com/43737828/49315231-3c145180-f530-11e8-9453-9d00644e2908.gif)
+
+ * 고르고 싶은 것들을 적는다.
+ * 시작버튼을 누른다.
+ * 정지버튼을 누른다.
+
+
