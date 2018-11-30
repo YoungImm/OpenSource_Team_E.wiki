@@ -15,7 +15,8 @@
 1. 프로그램을 실행시킨다.
 2. 원하는 항목을 선택한다. (음식, 놀거리, 직접선택)
 
-![ex_screenshot](https://github.com/Jyoung111/OpenSource_Team_E/blob/master/img/wiki1.PNG)
+<img width="377" alt="wiki1" src="https://user-images.githubusercontent.com/43737828/49316599-c5c61e00-f534-11e8-80a3-3ce9e1d8a762.png">
+
 
 
 
@@ -35,7 +36,7 @@
 
   * 다른 항목으로 가고 싶으면 리턴 버튼을 누른다.
 
-<img width="527" alt="return_wiki" src="https://user-images.githubusercontent.com/43737828/49315197-1e46ec80-f530-11e8-8c75-63a2eccf7e9d.png">
+<img width="753" alt="return_wiki" src="https://user-images.githubusercontent.com/43737828/49316629-df676580-f534-11e8-8672-e0c73d05d3e3.png">
 
 
 
