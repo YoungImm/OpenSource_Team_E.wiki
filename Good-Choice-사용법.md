@@ -51,29 +51,29 @@
 ### 놀거리
  
 > * 시작버튼을 누른다.
->
+
 > * 정지버튼을 누른다.
->
->
+
+
 >![play_wiki](https://user-images.githubusercontent.com/43737828/49316390-328ce880-f534-11e8-8ec8-d7342bd9742d.gif)
->
->
+
+
 
 
 
 ### 직접 선택
 
 > * 원하는 개수만큼 +버튼과 -버튼을 눌러 텍스트 창을 활성화 시킨다.
->
+
 >![self_wiki](https://user-images.githubusercontent.com/43737828/49316398-36206f80-f534-11e8-9a02-465eb428ad9b.gif)
->
->
+
+
 > * 고르고 싶은 것들을 적는다.
->
+
 > * 시작버튼을 누른다.
->
+
 > * 정지버튼을 누른다.
->
->![self2_wiki](https://user-images.githubusercontent.com/43737828/49316402-391b6000-f534-11e8-9ac2-d27535bf33c7.gif)
->
+
+![self2_wiki](https://user-images.githubusercontent.com/43737828/49316402-391b6000-f534-11e8-9ac2-d27535bf33c7.gif)
+
 
